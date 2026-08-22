@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отряд Полумесяц</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #121212;
+            position: relative;
+            overflow-x: hidden;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background: linear-gradient(90deg, #0d0715e8 0%, #160c23cc 46%, #100817b5 100%), url("https://img.ixbt.site/live/topics/preview/00/02/34/27/05dca8e769.png") center top / cover no-repeat;
+            opacity: .82;
+        }
+        body::after {
+            content: "";
+            position: fixed;
+            top: 20%;
+            left: -30%;
+            z-index: -1;
+            width: 70%;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #d8c6ff, transparent);
+            box-shadow: 0 0 20px 4px #a978ff99;
+            transform: rotate(-22deg);
+            animation: katana-slash 6s ease-in-out infinite;
+            pointer-events: none;
+        }
+        @keyframes katana-slash {
+            0%, 58%, 100% { opacity: 0; transform: translate(-20%, 40vh) rotate(-22deg); }
+            63% { opacity: .9; }
+            70% { opacity: 0; transform: translate(190%, -10vh) rotate(-22deg); }
+        }
+        .navbar {
+            background: #333;
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        .navbar a {
+            display: inline-block;
+            margin: 6px 20px;
+            color: #6c5ce7;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        .navbar a:hover { text-decoration: underline; }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        .section { margin-bottom: 40px; scroll-margin-top: 90px; }
+        .tab-content { display: none; animation: appear .3s ease; }
+        .tab-content.active { display: block; }
+        @keyframes appear {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        h1, h2, h3 { color: #9b8af5; }
+        h1 { text-align: center; margin: 40px 0; }
+        .card {
+            background: #222;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #3c3159;
+            box-shadow: 0 6px 18px #0006;
+        }
+        .card li { margin: 10px 0; }
+        .note-box { margin: 25px 0; padding: 18px 22px; background: #2d1d43; border-left: 4px solid #9b8af5; }
+        footer {
+            padding: 25px;
+            color: #999;
+            text-align: center;
+            border-top: 1px solid #333;
+        }
+        @media (max-width: 600px) {
+            .navbar a { margin: 5px 8px; font-size: 16px; }
+            .container { padding: 0 14px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar" aria-label="Основная навигация">
+        <a href="#about" data-tab="about">О нас</a>
+        <a href="#mission" data-tab="mission">Задачи</a>
+        <a href="#lore" data-tab="lore">Лор Кокушибо</a>
+        <a href="#philosophy" data-tab="philosophy">Философия</a>
+    </nav>
+
+    <main class="container">
+        <h1>🌙 Отряд Полумесяц</h1>
+
+        <section class="section tab-content active" id="about">
+            <h2>О нас</h2>
+            <div class="card">
+                <p>Отряд Полумесяц — элитная дисциплинарная организация, напрямую подчиняющаяся Кокушибо. Мы являемся глазами и ушами нашего предводителя, следим за порядком и соблюдением устава.</p>
+                <p>Наш отряд действует от лица Кокушибо и несёт ответственность за поддержание дисциплины в рядах демонов.</p>
+                <p>Каждый участник обязан сохранять хладнокровие, наблюдать за обстановкой и действовать только после оценки последствий. Сила Полумесяца в точности докладов и безупречном исполнении приказов.</p>
+                <div class="note-box"><strong>Знак отряда:</strong> полумесяц означает зоркость, скрытность и готовность действовать до рассвета.</div>
+            </div>
+        </section>
+
+        <section class="section tab-content" id="mission">
+            <h2>Миссия и задачи</h2>
+            <div class="card">
+                <ul>
+                    <li><strong>Надзор</strong> за соблюдением дисциплины</li>
+                    <li><strong>Расследование</strong> нарушений и спорных ситуаций</li>
+                    <li><strong>Докладывание</strong> о всех значимых происшествиях Кокушибо</li>
+                    <li><strong>Поддержание</strong> порядка в рядах демонов</li>
+                    <li><strong>Защита</strong> секретов и маршрутов Высшей Луны</li>
+                    <li><strong>Оценка</strong> готовности новых членов фракции</li>
+                </ul>
+                <p>Любое расследование начинается с фиксации фактов. Личные симпатии, страх и желание получить повышение не могут влиять на итоговый доклад.</p>
+            </div>
+        </section>
+
+        <section class="section tab-content" id="lore">
+            <h2>Лор Кокушибо</h2>
+            <div class="card">
+                <h3>История становления</h3>
+                <p><strong>Кокушибо</strong> когда-то был одним из сильнейших истребителей демонов. Его путь начался с благородной цели — защиты человечества от демонов. Однако трагические события перевернули его жизнь.</p>
+                <h3>Падение и возрождение</h3>
+                <p>После ужасной потери своих близких Кокушибо столкнулся с демоном невероятной силы. В смертельной битве он получил смертельное ранение, но был спасён ценой превращения в демона.</p>
+                <h3>Способности</h3>
+                <ul>
+                    <li><strong>Дыхание Луны</strong> — уникальная техника боя, позволяющая предсказывать движения противника</li>
+                    <li><strong>Создание клинков</strong> из собственной плоти — способность формировать смертоносное оружие</li>
+                    <li><strong>Сверхчеловеческая скорость</strong> и сила</li>
+                    <li><strong>Регенерация</strong> — восстановление даже после тяжелейших ранений</li>
+                </ul>
+                <h3>Отношение к отряду</h3>
+                <p>Кокушибо ценит порядок выше громких обещаний. Полумесяц был создан как инструмент наблюдения: его участники передают только проверенные сведения и не вмешиваются в дела, которые не входят в их полномочия.</p>
+                <p>Для подчинённых он остаётся недосягаемым ориентиром. Любая встреча с Первой Высшей Луной требует подготовки, уважения и полной ясности намерений.</p>
+            </div>
+        </section>
+
+        <section class="section tab-content" id="philosophy">
+            <h2>Философия и принципы</h2>
+            <div class="card">
+                <p>Кодекс чести отряда основан на следующих принципах:</p>
+                <ul>
+                    <li><strong>Безукоризненная преданность</strong> Кокушибо</li>
+                    <li><strong>Справедливость</strong> в решении конфликтов</li>
+                    <li><strong>Беспристрастность</strong> при расследовании</li>
+                    <li><strong>Конфиденциальность</strong> полученной информации</li>
+                    <li><strong>Выдержка</strong> перед лицом провокаций</li>
+                    <li><strong>Ответственность</strong> за каждое принятое решение</li>
+                </ul>
+                <p>Для отряда честь — это способность выполнить поручение без лишнего шума, сохранить жизнь союзника и вовремя сообщить о том, что может угрожать всей фракции.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>© 2026 Отряд Полумесяц</footer>
+    <script>
+        const tabs = document.querySelectorAll('[data-tab]');
+        const sections = document.querySelectorAll('.tab-content');
+
+        function showTab(tabId, updateHistory = true) {
+            const target = document.getElementById(tabId) || document.getElementById('about');
+            sections.forEach(section => section.classList.toggle('active', section === target));
+            tabs.forEach(tab => {
+                const active = tab.dataset.tab === target.id;
+                tab.classList.toggle('active', active);
+                tab.setAttribute('aria-current', active ? 'page' : 'false');
+            });
+            if (updateHistory) history.pushState(null, '', `#${target.id}`);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        tabs.forEach(tab => tab.addEventListener('click', event => {
+            event.preventDefault();
+            showTab(tab.dataset.tab);
+        }));
+        window.addEventListener('popstate', () => showTab(location.hash.slice(1), false));
+        showTab(location.hash.slice(1) || 'about', false);
+    </script>
+</body>
+</html>
